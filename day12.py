@@ -12,3 +12,12 @@ for x in [10,20,30]:
     print(sum)
     
     
+product = 1
+for x in [10,20,30]:
+     product = product*x
+     print(product)
+        
+count = 0
+for x in [10,20,30]:
+    count = count + 1
+    print(count)
